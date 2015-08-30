@@ -5,9 +5,11 @@
 #### GPicSync geocoding went fine but location wasn't written in pictures metadata
 Another software you've used may have altered or "corrupted" the picture metadata in a way that EXIFtool (library used by GPicSync) can't handle. Try geocoding with the original file coming from the camera to check.
 
-#### No indications of localization appears check first your .gpx file:
+#### No indications of localization appears
 
-A .gpx file is a "XML" file. You can open it and modify it easily in a text editor: it has plenty of tags
+Check your gpx file first then your pictures this way.
+
+You can open and modify your GPX file easily in a text editor: it has plenty of tags
 ````
 <tag>
 ....
@@ -45,8 +47,9 @@ which says at which location you were at a precise time.
 ...
 ```
 
-Use "Tools"->"GPX Inspector" to quickly see the data GPicSync finds in it. If your gpx file seems fine use "Tools"->"EXIF Reader" and check if your photos contain a 'Date/Time Original' field like (Date/Time Original : 2007:04:06 14:41:02). Some image processing software erase metadata (Picassa for example keeps the metadata).
+In GPicSync use "Tools"->"GPX Inspector" to quickly see the data GPicSync finds. 
 
-#### Geonames don't work
+If your gpx file seems fine use "Tools"->"EXIF Reader" and check now if your photos contain a 'Date/Time Original' field like (Date/Time Original : 2007:04:06 14:41:02). Some image processing software may erase metadata. 
 
-Please check geonames page (individual geonames account). https://code.google.com/p/gpicsync/wiki/GeonamesMetadata
+#### Geonames doesn't work
+
