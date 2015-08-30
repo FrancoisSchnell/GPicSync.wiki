@@ -1,0 +1,52 @@
+#### GPicSync stops?
+
+*Verify that your paths/names to the pictures and gpx files are ASCII (English characters)* as Unicode support is not complete. Alternatively you may try version 1.28. 
+
+#### GPicSync geocoding went fine but location wasn't written in pictures metadata
+Another software you've used may have altered or "corrupted" the picture metadata in a way that EXIFtool (library used by GPicSync) can't handle. Try geocoding with the original file coming from the camera to check.
+
+#### No indications of localization appears check first your .gpx file:
+
+A .gpx file is a "XML" file. You can open it and modify it easily in a text editor: it has plenty of tags
+````
+<tag>
+....
+</tag>
+```
+
+Gpx files have one or more
+
+```
+<trkseg>
+...
+</trkseg>
+which contain plenty of trackpoints
+<trkpt>
+...
+</trkpt>
+which says at which location you were at a precise time.
+...
+<trkseg>
+... 
+<trkpt lat="48.50517319" lon="7.13916969">
+<ele>700.46</ele>
+<time>2007-03-04T12:05:16Z</time>
+</trkpt>
+<trkpt lat="48.50517286" lon="7.13916759">
+<ele>704.30</ele>
+<time>2007-03-04T12:05:18Z</time>
+</trkpt>
+<trkpt lat="48.50517294" lon="7.13916550">
+<ele>708.15</ele>
+<time>2007-03-04T12:05:20Z</time>
+</trkpt
+ ... ... 
+</trkseg>
+...
+```
+
+Use "Tools"->"GPX Inspector" to quickly see the data GPicSync finds in it. If your gpx file seems fine use "Tools"->"EXIF Reader" and check if your photos contain a 'Date/Time Original' field like (Date/Time Original : 2007:04:06 14:41:02). Some image processing software erase metadata (Picassa for example keeps the metadata).
+
+#### Geonames don't work
+
+Please check geonames page (individual geonames account). https://code.google.com/p/gpicsync/wiki/GeonamesMetadata
