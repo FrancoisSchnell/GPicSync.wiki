@@ -10,7 +10,7 @@ Alternatively you can set your camera time to GMT (http://wwp.greenwichmeantime.
 
 Make sure your GPS receiver is recording a track log. Keep your GPSr ON during all the time you take pictures.
 
-## 3) Stop and sync
+## 3) Back and sync
 
 Put the pictures you want to geolocalize in a folder. Make sure the files names (and path and folder names) only have english characters. 
 
