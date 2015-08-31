@@ -6,7 +6,7 @@ Set the local time and date of your camera precisely before shooting.
 
 Alternatively you can set your camera time to GMT (http://wwp.greenwichmeantime.com/) which can be handy as you won’t have to set summer/winter time or when you travel through time zones. 
 
-## 2) Go outside and shoot
+## 2) Take pictures
 
 Make sure your GPS receiver is recording a track log. Keep your GPSr ON during all the time you take pictures.
 
