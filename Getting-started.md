@@ -6,11 +6,11 @@ Set the local time and date of your camera precisely before shooting.
 
 Alternatively you can set your camera time to GMT (http://wwp.greenwichmeantime.com/) which can be handy as you won’t have to set summer/winter time or when you travel through time zones. 
 
-## 2) Take pictures
+## 2) Take pictures while recording a tracklog 
 
 Make sure your GPS receiver is recording a track log. Keep your GPSr ON during all the time you take pictures.
 
-## 3) Sync
+## 3) Stop and sync
 
 Put the pictures you want to geolocalize in a folder. Make sure the files names (and path and folder names) only have english characters. 
 
