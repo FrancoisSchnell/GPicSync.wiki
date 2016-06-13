@@ -16,12 +16,12 @@ Put the pictures you want to geolocalize in a folder. Make sure the files names 
 
 Put your tracklog (.gpx) in the same folder (also use only english the file name characters).
 
-  . Launch GPicSync.
-  . Select your pictures folder
-  . Select your.gpx file
-  . Set your timezone or the UTC offset manually
-  . If you need to add geonames metada check "add geonames and geotags" but be aware there may be  problems with non-english characters (more info here)
-  . Hit the "synchronize !" button. You can stop and adjust your setting at any time.
+* Launch GPicSync.
+* Select your pictures folder
+* Select your.gpx file
+* Set your timezone or the UTC offset manually
+* If you need to add geonames metada check "add geonames and geotags" but be aware there may be  problems with non-english characters (more info here)
+* Hit the "synchronize !" button. You can stop and adjust your setting at any time.
 
 You should now see a line per picture with the file name found and the localization that has been written in the EXIF part of the picture (each geolocalization takes 1 to 3 seconds to process).
 
