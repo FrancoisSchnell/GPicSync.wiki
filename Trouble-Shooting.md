@@ -10,7 +10,7 @@ Another software you've used may have altered or "corrupted" the picture metadat
 Check your gpx file first then your pictures this way.
 
 You can open and modify your GPX file easily in a text editor: it has plenty of tags
-````
+```
 <tag>
 ....
 </tag>
