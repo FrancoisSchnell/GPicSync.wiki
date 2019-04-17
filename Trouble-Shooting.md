@@ -22,27 +22,31 @@ Gpx files have one or more
 <trkseg>
 ...
 </trkseg>
+```
 which contain plenty of trackpoints
+```
 <trkpt>
 ...
 </trkpt>
+```
 which says at which location you were at a precise time.
+```
 ...
 <trkseg>
-... 
-<trkpt lat="48.50517319" lon="7.13916969">
-<ele>700.46</ele>
-<time>2007-03-04T12:05:16Z</time>
-</trkpt>
-<trkpt lat="48.50517286" lon="7.13916759">
-<ele>704.30</ele>
-<time>2007-03-04T12:05:18Z</time>
-</trkpt>
-<trkpt lat="48.50517294" lon="7.13916550">
-<ele>708.15</ele>
-<time>2007-03-04T12:05:20Z</time>
-</trkpt
- ... ... 
+  ... 
+  <trkpt lat="48.50517319" lon="7.13916969">
+    <ele>700.46</ele>
+    <time>2007-03-04T12:05:16Z</time>
+  </trkpt>
+  <trkpt lat="48.50517286" lon="7.13916759">
+    <ele>704.30</ele>
+    <time>2007-03-04T12:05:18Z</time>
+  </trkpt>
+  <trkpt lat="48.50517294" lon="7.13916550">
+    <ele>708.15</ele>
+    <time>2007-03-04T12:05:20Z</time>
+  </trkpt
+  ... 
 </trkseg>
 ...
 ```
