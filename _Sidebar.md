@@ -1,0 +1,1 @@
+https://github.com/FrancoisSchnell/GPicSync.wiki.git
